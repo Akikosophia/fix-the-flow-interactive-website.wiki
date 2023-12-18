@@ -11,7 +11,7 @@
 
 ## Progressive disclosure
 
-* De dialog is de progressive disclosure omdat hier de stappen uitgelegd worden
+* De dialog is de progressive disclosure omdat hier de stappen uitgelegd worden. In het formulier staat er wat er ingevuld moet worden
 
 <img width="722" alt="Scherm­afbeelding 2023-12-18 om 10 33 07" src="https://github.com/Akikosophia/fix-the-flow-interactive-website/assets/144008863/7366e2e0-77cb-423c-89c4-3bc62e105aae">
 
