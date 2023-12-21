@@ -31,6 +31,14 @@ Op de persoonlijke pagina van Oba.
 Je kunt hier zoeken naar een boek in de zoekbalk , je kunt op de button uitgeleende boeken drukken dan zie je in overzicht van de boeken die je hebt geleend. Ook kun je een boek toevoegen aan je eigen lijst
 
 
+# Feedback van Nazneen Sheikkariem (tweedejaars student)
+
+Van Nazneen had ik geen feedback gekregen op het formulier/dialog alleen wel op de buttons die boven aan de huizenlijst staan. Wanneer de button bij de tekst in het huis komt te staan het doet, dan is de button die aangeeft waar je ben dus (huizen en lijsten button) niet meer nodig 
+
+## Tekening
+
+
+
 
 
 
